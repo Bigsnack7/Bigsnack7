@@ -2,7 +2,7 @@
 
 # Oludemi Joshua
 
-**Cloud Security Analyst at Nexora · Lagos, Nigeria**
+**Cloud Security Engineer at Nexora · Lagos, Nigeria**
 
 Cybersecurity Analyst · Cloud Security · Identity & Access Management · Security Automation
 
@@ -116,7 +116,7 @@ flowchart LR
 |---|---|
 | **Earned** | Microsoft SC-900 · AWS Solutions Architect Associate · HashiCorp Certified: Terraform Associate (004) · Microsoft SC-500 |
 | **In progress** | CompTIA Security+ (SY0-701) · Microsoft SC-200 |
-| **Education** | BSc Cybersecurity, Airforce Institute of Science and Technology (2022 to 2026), Second Class Upper |
+| **Education** | BSc Cybersecurity, Airforce Institute of Science and Technology (2022 to 2026), Second Class Upper 4.34 |
 | **Training** | Centri Blue Team Junior Analyst · Cisco Python Essentials 1 · Cisco Networking Basics · Ethical Hacking Essentials · Vulnerability Management · Threat Hunting · Digital Forensics · OSINT |
 
 ---
