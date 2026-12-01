@@ -2,7 +2,7 @@
 
 **Cybersecurity Analyst · Cloud Security · Identity & Access Management · Security Automation**
 
- Cloud Security Analyst at Nexora · Lagos, Nigeria · BSc Cybersecurity, Airforce Institute of Science and Technology
+ Cloud Security Analyst at Nexora · Lagos, Nigeria · 
 
 I build security systems as code and document how they behave under real conditions: cloud honeypots that feed MITRE-mapped detections, identity automation with safety gates, and an AI-assisted SOC platform. I document what works and where the limits are.
 
@@ -99,7 +99,7 @@ A security operations platform covering the full investigation lifecycle: **inge
 
 | | |
 |---|---|
-| **Earned** | Microsoft SC-900 · Microsoft SC-500 · HashiCorp Certified: Terraform Associate (004) |
+| **Earned** | Microsoft SC-900 · Aws solution architect associate · HashiCorp Certified: Terraform Associate (004) · SC-500 |
 | **In progress** | CompTIA Security+ (SY0-701) · Microsoft SC-200 |
 | **Education** | BSc Cybersecurity, Airforce Institute of Science and Technology (2022–2026), Second Class Upper |
 | **Training** | Centri Blue Team Junior Analyst · Cisco Python Essentials 1 · Cisco Networking Basics · Ethical Hacking Essentials · Vulnerability Management · Threat Hunting · Digital Forensics · OSINT |
