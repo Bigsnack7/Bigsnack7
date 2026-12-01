@@ -2,7 +2,7 @@
 
 **Cybersecurity Analyst · Cloud Security · Identity & Access Management · Security Automation**
 
-Junior IAM Analyst at Nomba · Lagos, Nigeria · BSc Cybersecurity, Airforce Institute of Science and Technology
+ Cloud Security Analyst at Nexora · Lagos, Nigeria · BSc Cybersecurity, Airforce Institute of Science and Technology
 
 I build security systems as code and document how they behave under real conditions: cloud honeypots that feed MITRE-mapped detections, identity automation with safety gates, and an AI-assisted SOC platform. I document what works and where the limits are.
 
