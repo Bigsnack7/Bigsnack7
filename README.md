@@ -1,63 +1,56 @@
-<div align="center">
-
 # Oludemi Joshua
 
-**Cybersecurity Analyst · Cloud Security · IAM · Security Automation**
+**Cybersecurity Analyst · Cloud Security · Identity & Access Management · Security Automation**
 
-I build, break, and document practical security systems across cloud, identity, and security operations.
+Junior IAM Analyst at Nomba · Lagos, Nigeria · BSc Cybersecurity, Airforce Institute of Science and Technology
 
-`AWS` `Azure` `Terraform` `Bicep` `PowerShell` `Python` `JavaScript`
+I build security systems as code and document how they behave under real conditions: cloud honeypots that feed MITRE-mapped detections, identity automation with safety gates, and an AI-assisted SOC platform. I document what works and where the limits are.
 
-**Learn → Build → Test → Document → Improve**
-
-</div>
-
-<!-- Add contact links here, e.g. LinkedIn and email -->
+[LinkedIn]((https://www.linkedin.com/in/oludemi-joshua-b6b59141b)) · [Email](mailto:youngfrezy16@gmail.com) · [GitHub](https://github.com/Bigsnack7) · [Instagram](https://www.instagram.com/oludemi_joshua/)
 
 ---
 
-## Targeting
+## Open to
 
-**SOC Analyst · Cloud Security Analyst · IAM / Security Automation**
-Also open to Cloud Security Engineering and IT Security Support roles.
+SOC Analyst · Cloud Security Analyst · IAM and Security Automation roles. Also Cloud Security Engineering.
 
 ---
 
 ## Featured projects
 
-### ☁️ [Azure Honeypot & SOC Lab (V2)](https://github.com/Bigsnack7/Honeypot-SOC_Lab.V2)
+### [Azure Honeypot & SOC Lab (V2)](https://github.com/Bigsnack7/Honeypot-SOC_Lab.V2)
 `Azure` `Microsoft Sentinel` `Bicep` `KQL` `Logic Apps` `GitHub Actions`
 
-A SOC lab defined entirely as code. Three internet-facing decoys (Windows RDP, Cowrie SSH, web) feed Microsoft Sentinel, which runs MITRE-mapped detections, threat-intel enrichment, and an automated SOAR playbook.
+A SOC lab defined entirely as code. Three internet-facing decoys (Windows RDP, Cowrie SSH, web) send telemetry to Microsoft Sentinel, which runs MITRE-mapped detections, threat-intelligence enrichment, and an automated SOAR playbook.
 
-- Isolated VNet with outbound internet denied, so a compromised decoy can't attack anything else.
-- Pipeline-health rules, added after a real three-day silent outage went undetected.
-- Sentinel workbook with a MITRE heat map and attack geo map.
+- **Containment:** isolated VNet with outbound internet denied, so a compromised decoy cannot attack other systems.
+- **Reliability:** pipeline-health rules, added after a real three-day silent log outage went undetected.
+- **Visibility:** Sentinel workbook with a MITRE ATT&CK heat map and an attack geo map.
 
-### 🪟 [Active Directory Automation Toolkit](https://github.com/Bigsnack7/AD_PS-automation) 
+### [Active Directory Automation Toolkit (ADAutoX)](https://github.com/Bigsnack7/AD_PS-automation)
 `PowerShell` `Active Directory` `Audit logging`
 
-Guarded automation for AD provisioning, user lifecycle, and security reporting, built as the `ADAutoX` module.
+Guarded automation for AD provisioning, user lifecycle, and security reporting, packaged as the `ADAutoX` module. Built alongside my IAM work and validated in a Windows Server lab.
 
-- Preflight, provision, verify, and report stages for bulk department provisioning.
-- `-WhatIf` previews, destructive-operation gates, protected-account checks, and rollback.
-- JSONL audit trail plus locked-out, inactive, and password-never-expires scans.
-- Offline test suite and manual evidence from a Windows Server lab.
+- **Staged bulk provisioning:** preflight, provision, verify, report.
+- **Safety controls:** `-WhatIf` previews, destructive-operation gates, protected-account checks, and rollback.
+- **Auditability:** JSONL audit trail, plus scans for locked-out, inactive, and password-never-expires accounts.
+- **Quality:** offline test suite and manual evidence from the lab.
 
-### 🛰️ [Terraform AWS Honeypot Lab](https://github.com/Bigsnack7/Terraform-Honeypot_Lab)
+### [Terraform AWS Honeypot Lab](https://github.com/Bigsnack7/Terraform-Honeypot_Lab)
 `AWS` `Terraform` `CloudWatch` `GitHub Actions (OIDC)`
 
-Isolated Linux (Cowrie), web (Flask), and Windows RDP honeypots deployed with Terraform, with CloudWatch and CloudTrail logging, Sysmon telemetry, and nine version-controlled Logs Insights investigation queries. Separate plan, apply, and destroy workflows with remote state protection.
+Isolated Linux (Cowrie), web (Flask), and Windows RDP honeypots deployed with Terraform, with CloudWatch and CloudTrail logging, Sysmon telemetry, and nine version-controlled Logs Insights investigation queries. Plan, apply, and destroy run as separate workflows with remote state protection.
 
-**Status:** deployed dev environment with runtime evidence for Linux, web, and Windows telemetry. Detection-query and Windows event validation is ongoing.
+**Status:** dev environment deployed, with runtime evidence for Linux, web, and Windows telemetry. Detection-query and Windows event validation is ongoing.
 
-### 🔐 [HEX WATCH CIPHER](https://github.com/Bigsnack7/hex-watch-cipher)
+### [HEX WATCH CIPHER](https://github.com/Bigsnack7/hex-watch-cipher)
 `JavaScript` `Web Crypto API`
 
-Client-side file and message encryption in the browser: AES-256-GCM, RSA-OAEP hybrid encryption, PBKDF2 key derivation, and HMAC integrity checks, with no backend uploads.
+Browser-based file and message encryption with no backend and no uploads. Uses AES-256-GCM, RSA-OAEP hybrid encryption, PBKDF2 key derivation, and HMAC integrity checks.
 
 <details>
-<summary><b>🌐 Enterprise Network Security Lab</b> (Cisco Packet Tracer)</summary>
+<summary><b>Enterprise Network Security Lab</b> (Cisco Packet Tracer)</summary>
 
 <br>
 
@@ -70,11 +63,9 @@ Enterprise network simulation covering VLANs and inter-VLAN routing, OSPF, HSRP 
 ## Currently building
 
 ### HEX WATCH: AI-native SOC platform
-**Ingestion → Detection → Correlation → Investigation → Automation → AI assistance**
-
-A security operations platform covering the full investigation lifecycle: event ingestion, detection and alert correlation, incident management, investigation workflows, automation, and AI-assisted analysis.
-
 `Python` `FastAPI` `React` `Redis` `Rust` `C++` `WebSockets` `LangGraph` `Redpanda`
+
+A security operations platform covering the full investigation lifecycle: **ingestion → detection → correlation → investigation → automation → AI assistance**. It handles event ingestion, alert correlation, incident management, investigation workflows, and AI-assisted analysis.
 
 **Status:** active development.
 
@@ -93,7 +84,7 @@ A security operations platform covering the full investigation lifecycle: event 
 
 | Domain | Tools & concepts |
 |---|---|
-| **Security operations** | Blue team, SOC operations, detection engineering, MITRE ATT&CK mapping |
+| **Security operations** | SOC operations, detection engineering, MITRE ATT&CK mapping, threat hunting |
 | **Cloud security** | AWS, Azure, Microsoft Sentinel |
 | **Detection & investigation** | KQL, CloudWatch Logs Insights |
 | **Infrastructure as code** | Terraform, Bicep, GitHub Actions (OIDC) |
@@ -104,19 +95,15 @@ A security operations platform covering the full investigation lifecycle: event 
 
 ---
 
-## Certifications & training
+## Certifications & education
 
-**Roadmap:** Microsoft SC-900 → SC-300 → HashiCorp Terraform Associate (004) → Microsoft SC-500
-
-**Completed training:** Centri Blue Team Junior Analyst · Cisco Python Essentials 1 · Cisco Networking Basics · Ethical Hacking Essentials · Vulnerability Management · Threat Hunting · Digital Forensics · OSINT
+| | |
+|---|---|
+| **Earned** | Microsoft SC-900 · Microsoft SC-500 · HashiCorp Certified: Terraform Associate (004) |
+| **In progress** | CompTIA Security+ (SY0-701) · Microsoft SC-200 |
+| **Education** | BSc Cybersecurity, Airforce Institute of Science and Technology (2022–2026), Second Class Upper |
+| **Training** | Centri Blue Team Junior Analyst · Cisco Python Essentials 1 · Cisco Networking Basics · Ethical Hacking Essentials · Vulnerability Management · Threat Hunting · Digital Forensics · OSINT |
 
 ---
 
-<div align="center">
-
-I demonstrate what works, document the limits, and keep improving.
 Open to collaborating on practical security engineering and open-source security projects.
-
-[![GitHub](https://img.shields.io/badge/GitHub-BigSnack7-181717?style=for-the-badge&logo=github)](https://github.com/Bigsnack7)
-
-</div>
